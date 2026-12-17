@@ -1,0 +1,5 @@
+{
+  "name": "Fit Curve",
+  "init": "fit-curve.js",
+  "function": "start"
+}
